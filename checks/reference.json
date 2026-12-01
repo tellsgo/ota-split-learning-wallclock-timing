@@ -1,0 +1,740 @@
+{
+  "1": {
+    "paper": "14.9\\%",
+    "kind": "result",
+    "source": "L",
+    "reference": 14.935
+  },
+  "2": {
+    "paper": "91.0\\%",
+    "kind": "result",
+    "source": "L",
+    "reference": 90.9825
+  },
+  "5": {
+    "paper": "2~ms",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.18557195877
+  },
+  "6": {
+    "paper": "0.383",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.382739874781
+  },
+  "7": {
+    "paper": "-0.403",
+    "kind": "derived",
+    "source": "T",
+    "reference": -0.402759395703
+  },
+  "8": {
+    "paper": "0.610",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.609834945633
+  },
+  "9": {
+    "paper": "\\tfrac12",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.5
+  },
+  "10": {
+    "paper": "2",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.0
+  },
+  "11": {
+    "paper": "2",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.0
+  },
+  "12": {
+    "paper": "\\frac12",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.5
+  },
+  "13": {
+    "paper": "-1",
+    "kind": "derived",
+    "source": "T",
+    "reference": -1.0
+  },
+  "14": {
+    "paper": "0.403",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.402759395703
+  },
+  "15": {
+    "paper": "2",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.0
+  },
+  "16": {
+    "paper": "\\tfrac12",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.5
+  },
+  "17": {
+    "paper": "\\tfrac12",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.5
+  },
+  "18": {
+    "paper": "2",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.0
+  },
+  "19": {
+    "paper": "0.1936",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.193623848789
+  },
+  "20": {
+    "paper": "0.0990",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.098984989998
+  },
+  "21": {
+    "paper": "0.066",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.0664988999924
+  },
+  "29": {
+    "paper": "0.592",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.592211914644
+  },
+  "30": {
+    "paper": "0.595",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.59477316948
+  },
+  "31": {
+    "paper": "0.598",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.598144285032
+  },
+  "32": {
+    "paper": "0.298",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.298465859783
+  },
+  "33": {
+    "paper": "0.294",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.293869146791
+  },
+  "34": {
+    "paper": "0.288",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.287994835279
+  },
+  "36": {
+    "paper": "0.589",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.588827855712
+  },
+  "37": {
+    "paper": "0.592",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.591880755654
+  },
+  "38": {
+    "paper": "0.596",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.59589768433
+  },
+  "39": {
+    "paper": "0.301",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.301359531947
+  },
+  "40": {
+    "paper": "0.297",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.296603179345
+  },
+  "41": {
+    "paper": "0.290",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.290390273119
+  },
+  "43": {
+    "paper": "0.585",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.585482903915
+  },
+  "44": {
+    "paper": "0.589",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.589014791831
+  },
+  "45": {
+    "paper": "0.594",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.593665333294
+  },
+  "46": {
+    "paper": "0.304",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.303881221421
+  },
+  "47": {
+    "paper": "0.299",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.299020889554
+  },
+  "48": {
+    "paper": "0.293",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.292555804686
+  },
+  "50": {
+    "paper": "0.561",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.561203115866
+  },
+  "51": {
+    "paper": "0.568",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.567758072381
+  },
+  "52": {
+    "paper": "0.577",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.576684981689
+  },
+  "53": {
+    "paper": "0.317",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.316763743173
+  },
+  "54": {
+    "paper": "0.312",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.31183836007
+  },
+  "55": {
+    "paper": "0.305",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.304736452632
+  },
+  "56": {
+    "paper": "0.012",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.0116906606015
+  },
+  "57": {
+    "paper": "0.049",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.048631829767
+  },
+  "58": {
+    "paper": "0.60983",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.609834945633
+  },
+  "59": {
+    "paper": "0.38274",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.382739874781
+  },
+  "60": {
+    "paper": "0.288",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.287994835279
+  },
+  "61": {
+    "paper": "0.317",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.316763743173
+  },
+  "71": {
+    "paper": "1\\%",
+    "kind": "derived",
+    "source": "T",
+    "reference": 1.0101010101
+  },
+  "72": {
+    "paper": "0.0101",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.010101010101
+  },
+  "77": {
+    "paper": "4",
+    "kind": "result",
+    "source": "L",
+    "reference": 6.0
+  },
+  "78": {
+    "paper": "10",
+    "kind": "result",
+    "source": "L",
+    "reference": 10.0
+  },
+  "79": {
+    "paper": "11",
+    "kind": "result",
+    "source": "L",
+    "reference": 11.0
+  },
+  "82": {
+    "paper": "10",
+    "kind": "result",
+    "source": "L",
+    "reference": 10.0
+  },
+  "86": {
+    "paper": "0.418",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.418109821
+  },
+  "87": {
+    "paper": "0.619",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.619088255
+  },
+  "88": {
+    "paper": "0.603",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.602809205
+  },
+  "93": {
+    "paper": "three",
+    "kind": "result",
+    "source": "L",
+    "reference": 3.0
+  },
+  "94": {
+    "paper": "11",
+    "kind": "result",
+    "source": "L",
+    "reference": 11.0
+  },
+  "97": {
+    "paper": "0.100",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.100080454
+  },
+  "98": {
+    "paper": "0.259",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.259309798
+  },
+  "100": {
+    "paper": "2",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.0
+  },
+  "101": {
+    "paper": "2",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.0
+  },
+  "102": {
+    "paper": "2",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.0
+  },
+  "106": {
+    "paper": "0.600",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.6
+  },
+  "107": {
+    "paper": "0.300",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.3
+  },
+  "108": {
+    "paper": "0.269",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.269247620806
+  },
+  "109": {
+    "paper": "0.037",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.0369411691655
+  },
+  "175": {
+    "paper": "0.075",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.0747227245308
+  },
+  "176": {
+    "paper": "0.418",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.418109821093
+  },
+  "177": {
+    "paper": "0.619",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.61908825454
+  },
+  "178": {
+    "paper": "0.264",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.26381398924
+  },
+  "179": {
+    "paper": "1.113",
+    "kind": "derived",
+    "source": "T",
+    "reference": 1.11256964456
+  },
+  "180": {
+    "paper": "0.603",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.602809201492
+  },
+  "186": {
+    "paper": "1.08~ms",
+    "kind": "derived",
+    "source": "T",
+    "reference": 1.08402066601
+  },
+  "187": {
+    "paper": "1.31~ms",
+    "kind": "derived",
+    "source": "T",
+    "reference": 1.31243396735
+  },
+  "211": {
+    "paper": "one and a half",
+    "kind": "result",
+    "source": "L",
+    "reference": 1.54044
+  },
+  "212": {
+    "paper": "91.0\\%",
+    "kind": "result",
+    "source": "L",
+    "reference": 90.9825
+  },
+  "213": {
+    "paper": "14.9\\%",
+    "kind": "result",
+    "source": "L",
+    "reference": 14.935
+  },
+  "214": {
+    "paper": "half",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.53151
+  },
+  "215": {
+    "paper": "10",
+    "kind": "result",
+    "source": "L",
+    "reference": 10.0
+  },
+  "216": {
+    "paper": "12",
+    "kind": "result",
+    "source": "L",
+    "reference": 12.0
+  },
+  "220": {
+    "paper": "2.09\\%",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.09143746663
+  },
+  "229": {
+    "paper": "3",
+    "kind": "result",
+    "source": "L",
+    "reference": 3.0
+  },
+  "230": {
+    "paper": "8",
+    "kind": "result",
+    "source": "L",
+    "reference": 8.0
+  },
+  "231": {
+    "paper": "0.298",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.298465859783
+  },
+  "232": {
+    "paper": "0.269",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.269247620806
+  },
+  "233": {
+    "paper": "0.300",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.3
+  },
+  "236": {
+    "paper": "0.240",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.240108
+  },
+  "237": {
+    "paper": "0.204",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.204496
+  },
+  "238": {
+    "paper": "0.291",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.290692
+  },
+  "239": {
+    "paper": "0.293",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.292614
+  },
+  "240": {
+    "paper": "0.300",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.3
+  },
+  "241": {
+    "paper": "0.269",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.269247620806
+  },
+  "244": {
+    "paper": "0.290",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.289588
+  },
+  "245": {
+    "paper": "0.269",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.26949
+  },
+  "249": {
+    "paper": "0.30",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.301359531947
+  },
+  "250": {
+    "paper": "0.298",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.298465859783
+  },
+  "256": {
+    "paper": "7\\%",
+    "kind": "result",
+    "source": "L",
+    "reference": 6.37
+  },
+  "264": {
+    "paper": "0.037",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.0369411691655
+  },
+  "267": {
+    "paper": "0.298",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.298465859783
+  },
+  "268": {
+    "paper": "0.240",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.240108
+  },
+  "293": {
+    "paper": "(1-2p_e)",
+    "kind": "derived",
+    "source": "T",
+    "reference": "(1-p)-p = 1-2p"
+  },
+  "294": {
+    "paper": "90 degrees",
+    "kind": "derived",
+    "source": "T",
+    "reference": 90.0
+  },
+  "295": {
+    "paper": "45 degrees",
+    "kind": "derived",
+    "source": "T",
+    "reference": 45.0
+  },
+  "296": {
+    "paper": "64~Hz",
+    "kind": "derived",
+    "source": "T",
+    "reference": 64.1025641026
+  },
+  "297": {
+    "paper": "0.32",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.321071147777
+  },
+  "298": {
+    "paper": "1.43~ms",
+    "kind": "derived",
+    "source": "T",
+    "reference": 1.42758313333
+  },
+  "299": {
+    "paper": "0.65~ms",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.648901424242
+  },
+  "300": {
+    "paper": "2.9",
+    "kind": "derived",
+    "source": "T",
+    "reference": 2.85516626667
+  },
+  "301": {
+    "paper": "-0.166",
+    "kind": "derived",
+    "source": "T",
+    "reference": -0.165957597818
+  },
+  "302": {
+    "paper": "-0.148",
+    "kind": "derived",
+    "source": "T",
+    "reference": -0.148258873233
+  },
+  "303": {
+    "paper": "-0.085",
+    "kind": "derived",
+    "source": "T",
+    "reference": -0.0849813431777
+  },
+  "304": {
+    "paper": "0.227",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.227095070852
+  },
+  "305": {
+    "paper": "1",
+    "kind": "derived",
+    "source": "T",
+    "reference": 1.0
+  },
+  "306": {
+    "paper": "1",
+    "kind": "derived",
+    "source": "T",
+    "reference": 1.0
+  },
+  "307": {
+    "paper": "0.561",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.561203115866
+  },
+  "308": {
+    "paper": "0.592",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.592211914644
+  },
+  "309": {
+    "paper": "0.589",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.588827855712
+  },
+  "310": {
+    "paper": "0.301",
+    "kind": "derived",
+    "source": "T",
+    "reference": 0.301359531947
+  },
+  "311": {
+    "paper": "0.55",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.55
+  },
+  "312": {
+    "paper": "0.65",
+    "kind": "result",
+    "source": "L",
+    "reference": 0.65
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "passed": true,
+  "selected_noise_variance": 0.1,
+  "levels": [
+    {
+      "noise_variance": 0.1,
+      "passed": true,
+      "rows": [
+        {
+          "tag": "A_gate_s73170001_d0.0000_csi_k64_v0.1",
+          "task": "A",
+          "seed": 73170001,
+          "displacement": 0.0,
+          "method": "csi",
+          "pilot_pairs": 0,
+          "noise_variance": 0.1,
+          "service": {
+            "ce": 0.2355623096227646,
+            "accuracy": 0.9391
+          },
+          "train_evaluation": {
+            "ce": 0.2166050374507904,
+            "accuracy": 0.9453125
+          },
+          "rho": 1.0,
+          "calibration_alpha": {
+            "real": 1.0,
+            "imag": 0.0
+          },
+          "post": {
+            "real": 1.0,
+            "imag": 0.0
+          },
+          "calibration": {
+            "oracle": false,
+            "calibration_not_used": true
+          },
+          "checks": {
+            "norm_clips": 0,
+            "digital_clips": 0,
+            "max_forward_power": 1.0000005960464478,
+            "max_reverse_power": 0.0
+          },
+          "trace": [
+            {
+              "update": 1,
+              "ce": 2.3025851249694824,
+              "accuracy": 0.09375
+            },
+            {
+              "update": 127,
+              "ce": 0.9694814085960388,
+              "accuracy": 0.625
+            },
+            {
+              "update": 253,
+              "ce": 0.8184705376625061,
+              "accuracy": 0.78125
+            },
+            {
+              "update": 379,
+              "ce": 0.7070097923278809,
+              "accuracy": 0.84375
+            },
+            {
+              "update": 505,
+              "ce": 0.5364924669265747,
+              "accuracy": 0.875
+            },
+            {
+              "update": 631,
+              "ce": 0.21093866229057312,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 757,
+              "ce": 0.4682896137237549,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 883,
+              "ce": 0.3256341218948364,
+              "accuracy": 0.96875
+            },
+            {
+              "update": 1009,
+              "ce": 0.3378022015094757,
+              "accuracy": 0.90625
+            },
+            {
+              "update": 1135,
+              "ce": 0.4897463321685791,
+              "accuracy": 0.875
+            },
+            {
+              "update": 1261,
+              "ce": 0.3363420367240906,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 1387,
+              "ce": 0.20466776192188263,
+              "accuracy": 0.96875
+            },
+            {
+              "update": 1513,
+              "ce": 0.2801436483860016,
+              "accuracy": 0.90625
+            },
+            {
+              "update": 1639,
+              "ce": 0.42253291606903076,
+              "accuracy": 0.84375
+            },
+            {
+              "update": 1765,
+              "ce": 0.5973316431045532,
+              "accuracy": 0.875
+            },
+            {
+              "update": 1891,
+              "ce": 0.2627786695957184,
+              "accuracy": 0.90625
+            },
+            {
+              "update": 2017,
+              "ce": 0.03717049956321716,
+              "accuracy": 1.0
+            },
+            {
+              "update": 2143,
+              "ce": 0.8597962856292725,
+              "accuracy": 0.90625
+            },
+            {
+              "update": 2269,
+              "ce": 0.33126339316368103,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 2395,
+              "ce": 0.2670186460018158,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 2521,
+              "ce": 0.37155681848526,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 2647,
+              "ce": 0.14415940642356873,
+              "accuracy": 0.96875
+            },
+            {
+              "update": 2773,
+              "ce": 0.539465069770813,
+              "accuracy": 0.96875
+            },
+            {
+              "update": 2899,
+              "ce": 0.08410682529211044,
+              "accuracy": 1.0
+            },
+            {
+              "update": 3025,
+              "ce": 0.17801940441131592,
+              "accuracy": 0.96875
+            },
+            {
+              "update": 3151,
+              "ce": 0.17477327585220337,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 3277,
+              "ce": 0.05040257051587105,
+              "accuracy": 1.0
+            },
+            {
+              "update": 3403,
+              "ce": 0.2881068289279938,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 3529,
+              "ce": 0.22563299536705017,
+              "accuracy": 0.90625
+            },
+            {
+              "update": 3584,
+              "ce": 0.0898405984044075,
+              "accuracy": 0.96875
+            }
+          ],
+          "costs": {
+            "training_blocks": 114688,
+            "updates": 3584,
+            "forward_rf": 1835008,
+            "reverse_rf": 0,
+            "csi_pilot_rf": 229376,
+            "statistical_pilot_pairs": 0,
+            "statistical_pilot_rf": 0,
+            "rf_total": 2064384,
+            "norm_bits": 0,
+            "digital_gradient_bits": 117440512,
+            "calibration_bits": 0,
+            "common_schedule_bits": 192,
+            "phase_code_bits_local": null,
+            "wait_lambda_per_block": null,
+            "wait_seconds_3p5GHz_15mps": null,
+            "privileged_exact_rho": false
+          },
+          "seconds": 5.3268883228302,
+          "checkpoint_dir": "checkpoints/A_gate_s73170001_d0.0000_csi_k64_v0.1"
+        },
+        {
+          "tag": "A_gate_s73170002_d0.0000_csi_k64_v0.1",
+          "task": "A",
+          "seed": 73170002,
+          "displacement": 0.0,
+          "method": "csi",
+          "pilot_pairs": 0,
+          "noise_variance": 0.1,
+          "service": {
+            "ce": 0.2509686052799225,
+            "accuracy": 0.9348
+          },
+          "train_evaluation": {
+            "ce": 0.22107233107089996,
+            "accuracy": 0.9404296875
+          },
+          "rho": 1.0,
+          "calibration_alpha": {
+            "real": 1.0,
+            "imag": 0.0
+          },
+          "post": {
+            "real": 1.0,
+            "imag": 0.0
+          },
+          "calibration": {
+            "oracle": false,
+            "calibration_not_used": true
+          },
+          "checks": {
+            "norm_clips": 0,
+            "digital_clips": 0,
+            "max_forward_power": 1.0000005960464478,
+            "max_reverse_power": 0.0
+          },
+          "trace": [
+            {
+              "update": 1,
+              "ce": 2.3025851249694824,
+              "accuracy": 0.03125
+            },
+            {
+              "update": 127,
+              "ce": 1.1521117687225342,
+              "accuracy": 0.5625
+            },
+            {
+              "update": 253,
+              "ce": 0.6167218089103699,
+              "accuracy": 0.875
+            },
+            {
+              "update": 379,
+              "ce": 0.7972040176391602,
+              "accuracy": 0.75
+            },
+            {
+              "update": 505,
+              "ce": 0.6379793882369995,
+              "accuracy": 0.875
+            },
+            {
+              "update": 631,
+              "ce": 0.5425306558609009,
+              "accuracy": 0.78125
+            },
+            {
+              "update": 757,
+              "ce": 0.578029453754425,
+              "accuracy": 0.84375
+            },
+            {
+              "update": 883,
+              "ce": 0.5864148139953613,
+              "accuracy": 0.875
+            },
+            {
+              "update": 1009,
+              "ce": 0.38147589564323425,
+              "accuracy": 0.90625
+            },
+            {
+              "update": 1135,
+              "ce": 0.7686511278152466,
+              "accuracy": 0.75
+            },
+            {
+              "update": 1261,
+              "ce": 0.2726163864135742,
+              "accuracy": 0.96875
+            },
+            {
+              "update": 1387,
+              "ce": 0.28758570551872253,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 1513,
+              "ce": 0.6090286374092102,
+              "accuracy": 0.8125
+            },
+            {
+              "update": 1639,
+              "ce": 0.2385088950395584,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 1765,
+              "ce": 0.08129614591598511,
+              "accuracy": 0.96875
+            },
+            {
+              "update": 1891,
+              "ce": 0.08917149901390076,
+              "accuracy": 1.0
+            },
+            {
+              "update": 2017,
+              "ce": 0.3706572353839874,
+              "accuracy": 0.875
+            },
+            {
+              "update": 2143,
+              "ce": 0.25634345412254333,
+              "accuracy": 0.90625
+            },
+            {
+              "update": 2269,
+              "ce": 0.2849058210849762,
+              "accuracy": 0.875
+            },
+            {
+              "update": 2395,
+              "ce": 0.49415409564971924,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 2521,
+              "ce": 0.10097455978393555,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 2647,
+              "ce": 0.2450283318758011,
+              "accuracy": 0.90625
+            },
+            {
+              "update": 2773,
+              "ce": 0.5917636156082153,
+              "accuracy": 0.90625
+            },
+            {
+              "update": 2899,
+              "ce": 0.28078243136405945,
+              "accuracy": 0.875
+            },
+            {
+              "update": 3025,
+              "ce": 0.2645377814769745,
+              "accuracy": 0.875
+            },
+            {
+              "update": 3151,
+              "ce": 0.17165625095367432,
+              "accuracy": 1.0
+            },
+            {
+              "update": 3277,
+              "ce": 0.27276143431663513,
+              "accuracy": 0.9375
+            },
+            {
+              "update": 3403,
+              "ce": 0.40536990761756897,
+              "accuracy": 0.875
+            },
+            {
+              "update": 3529,
+              "ce": 0.04824885353446007,
+              "accuracy": 1.0
+            },
+            {
+              "update": 3584,
+              "ce": 0.5263671278953552,
+              "accuracy": 0.875
+            }
+          ],
+          "costs": {
+            "training_blocks": 114688,
+            "updates": 3584,
+            "forward_rf": 1835008,
+            "reverse_rf": 0,
+            "csi_pilot_rf": 229376,
+            "statistical_pilot_pairs": 0,
+            "statistical_pilot_rf": 0,
+            "rf_total": 2064384,
+            "norm_bits": 0,
+            "digital_gradient_bits": 117440512,
+            "calibration_bits": 0,
+            "common_schedule_bits": 192,
+            "phase_code_bits_local": null,
+            "wait_lambda_per_block": null,
+            "wait_seconds_3p5GHz_15mps": null,
+            "privileged_exact_rho": false
+          },
+          "seconds": 4.475554466247559,
+          "checkpoint_dir": "checkpoints/A_gate_s73170002_d0.0000_csi_k64_v0.1"
+        }
+      ]
+    }
+  ],
+  "completed_unix": 1794928433.0886836
+}

@@ -1,0 +1,75 @@
+{
+  "seed": 73172003,
+  "d": 0.2,
+  "mode": "pipeline",
+  "lr": 0.1,
+  "updates": 4032,
+  "delay": 3,
+  "rho": 0.6425118365775732,
+  "ce": 0.5064486968762753,
+  "accuracy": 0.8739013671875,
+  "trace": [
+    {
+      "update": 403,
+      "training_loss": 0.7120544922350599,
+      "estimated_expected_loss": 0.5179268204658831,
+      "expected_gradient_squared_norm": 0.0007839872977286378
+    },
+    {
+      "update": 806,
+      "training_loss": 0.4761352364744659,
+      "estimated_expected_loss": 0.4977857695981763,
+      "expected_gradient_squared_norm": 0.0004338731904570292
+    },
+    {
+      "update": 1210,
+      "training_loss": 0.632536017673896,
+      "estimated_expected_loss": 0.48531321844952385,
+      "expected_gradient_squared_norm": 0.0009052287411141088
+    },
+    {
+      "update": 1613,
+      "training_loss": 0.4192138809746239,
+      "estimated_expected_loss": 0.5020552719038145,
+      "expected_gradient_squared_norm": 0.00042602372153322323
+    },
+    {
+      "update": 2016,
+      "training_loss": 0.4492055853433288,
+      "estimated_expected_loss": 0.4916995689222038,
+      "expected_gradient_squared_norm": 0.0011637995237461008
+    },
+    {
+      "update": 2419,
+      "training_loss": 0.5050312803237366,
+      "estimated_expected_loss": 0.490812588052864,
+      "expected_gradient_squared_norm": 0.000937854209969568
+    },
+    {
+      "update": 2822,
+      "training_loss": 0.5856372352433867,
+      "estimated_expected_loss": 0.4934166946775302,
+      "expected_gradient_squared_norm": 0.00033652353815581703
+    },
+    {
+      "update": 3226,
+      "training_loss": 0.43606471659509666,
+      "estimated_expected_loss": 0.4882772112744903,
+      "expected_gradient_squared_norm": 0.0007199610563068035
+    },
+    {
+      "update": 3629,
+      "training_loss": 0.5278936721697458,
+      "estimated_expected_loss": 0.4911204625862893,
+      "expected_gradient_squared_norm": 0.00037217833634458307
+    },
+    {
+      "update": 4032,
+      "training_loss": 0.4195646101418589,
+      "estimated_expected_loss": 0.5068980190229773,
+      "expected_gradient_squared_norm": 0.00044878835041047927
+    }
+  ],
+  "seconds": 1.9278979301452637,
+  "peak_rss_kib": 62380
+}

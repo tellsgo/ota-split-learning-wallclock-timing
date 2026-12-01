@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=stealth, font=\small,
+  box/.style={draw, rounded corners=2pt, align=center, inner sep=5pt},
+  flow/.style={->, semithick}]
+\node[box, text width=12cm] (inputs) at (0,0)
+  {Inputs, speed $v$, wavelength $\lambda$, angular power spectrum $p$\\
+   (or correlation at candidate displacements),\\ natural displacement $d_0$, overhead $\tilde d$, motion direction $\vartheta_m$, moment ratio $\varsigma$};
+\node[box] (rho) at (0,-1.55) {Compute $\rho(d)$ from the spectrum using~(7), or take the given correlation};
+\node[box] (schedule) at (0,-2.55) {Choose the schedule};
+\node[box, text width=6cm, minimum height=1.65cm] (sync) at (-3.5,-4.35)
+  {Synchronous\\[3pt] $\displaystyle d^\star\in\arg\min_{d\ge d_0}(\tilde d+d)\left(\varsigma+\frac{1-|\rho(d)|^2}{|\rho(d)|^2}\right)$};
+\node[box, text width=6cm, minimum height=1.65cm] (pipe) at (3.5,-4.35)
+  {Pipelined (staleness-free surrogate)\\[3pt] $\displaystyle d^\star\in\arg\max_{d\ge d_0}\frac{|\rho(d)|^2}{1-|\rho(d)|^2}$};
+\node[box] (decision) at (0,-6.25) {$d^\star=d_0$?};
+\node[box, text width=4.5cm] (now) at (-3.5,-7.55) {Send at once};
+\node[box, text width=5cm] (wait) at (3.5,-7.55) {Hold the seed for\\ $(d^\star-d_0)\lambda/v$ seconds};
+\node[box, text width=11cm] (phase) at (0,-9.15)
+  {At the transmitter, multiply the backward signal by $e^{j\arg\rho(d^\star)}$\\
+   (a sign flip when $\rho$ is real and negative)};
+\draw[flow] (inputs) -- (rho);
+\draw[flow] (rho) -- (schedule);
+\draw[flow] (schedule.south) -- ++(0,-0.3) -| (sync.north);
+\draw[flow] (schedule.south) -- ++(0,-0.3) -| (pipe.north);
+\draw[semithick] (sync.south) |- (0,-5.6) -| (pipe.south);
+\draw[flow] (0,-5.6) -- (decision.north);
+\draw[flow] (decision.south) -- ++(0,-0.25) -| node[pos=0.25, above] {yes} (now.north);
+\draw[flow] (decision.south) -- ++(0,-0.25) -| node[pos=0.25, above] {no} (wait.north);
+\draw[semithick] (now.south) |- (0,-8.55) -| (wait.south);
+\draw[flow] (0,-8.55) -- (phase.north);
+\end{tikzpicture}

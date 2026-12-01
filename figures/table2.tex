@@ -1,0 +1,25 @@
+\begin{table}[t]\centering\caption{Simulation parameters}\label{tab:params}\footnotesize
+\begin{tabular}{@{}p{0.27\textwidth}p{0.20\textwidth}@{\hspace{1em}}p{0.29\textwidth}p{0.17\textwidth}@{}}
+\toprule
+\multicolumn{2}{@{}l}{Codebook task} & \multicolumn{2}{l@{}}{CIFAR-10 task}\\
+\cmidrule(r{1em}){1-2}\cmidrule(l){3-4}
+Parameter & Value & Parameter & Value\\
+\midrule
+Messages, channel uses per block & 8, 4 & Transmit dimensions, channel uses & 4, 8\\
+Transmit ports, receive antennas & 2, 1 & Receive antennas & 1\\
+Forward, backward noise variance & 0.10, 0.0009 & Forward, backward noise variance & 0.01, 0.0009\\
+Forward, backward SNR & 10 dB, 30.5 dB & SGD momentum, weight decay & 0.9, $5\times10^{-4}$\\
+Restored norm & 16 bits & One-cycle peak learning rate, warm-up fraction & 0.05, 15\%\\
+Pilot pairs & 64 (1024 near the zero) & Batch size, reference epochs & 128, 40 (15\,600 updates)\\
+Diagonal loading, eigenvalue floor & 0.02, 0.02 & Monte Carlo realizations & 4\\
+Adam learning rates (transmitter, receiver), batch size & 0.01, 0.03, 32 & & \\
+Transmitter projected SGD step size (send-time sweeps) & 0.1 & & \\
+Training blocks (single-antenna mechanisms) & 4032 & & \\
+CSI reference blocks & 5440 & & \\
+Test blocks, Monte Carlo realizations & 8192, 8 & & \\
+Bootstrap resamples & 20\,000 & & \\
+\midrule
+\multicolumn{4}{@{}l}{Carrier, speed (all tasks): 3.5 GHz, 15 m/s}\\
+\bottomrule
+\end{tabular}
+\end{table}

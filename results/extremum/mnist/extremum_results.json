@@ -1,0 +1,873 @@
+{
+  "original": {
+    "tag": "A_confirm_lr0.1_s73171001_d0.5900_oracle_k64_v0.1",
+    "task": "A",
+    "seed": 73171001,
+    "displacement": 0.59,
+    "method": "oracle",
+    "pilot_pairs": 0,
+    "noise_variance": 0.1,
+    "service": {
+      "ce": 0.4371740221977234,
+      "accuracy": 0.88
+    },
+    "train_evaluation": {
+      "ce": 0.4024139642715454,
+      "accuracy": 0.8887939453125
+    },
+    "rho": -0.3996009470092562,
+    "calibration_alpha": {
+      "real": -0.3996009470092561,
+      "imag": 1.5612511283791264e-17
+    },
+    "post": {
+      "real": -1.0,
+      "imag": 0.0
+    },
+    "calibration": {
+      "oracle": true,
+      "calibration_not_used": true
+    },
+    "checks": {
+      "norm_clips": 15453,
+      "digital_clips": 0,
+      "max_forward_power": 1.0000005960464478,
+      "max_reverse_power": 1.0000004768371582
+    },
+    "trace": [
+      {
+        "update": 1,
+        "ce": 2.3025851249694824,
+        "accuracy": 0.25
+      },
+      {
+        "update": 127,
+        "ce": 1.3417775630950928,
+        "accuracy": 0.625
+      },
+      {
+        "update": 253,
+        "ce": 0.9315452575683594,
+        "accuracy": 0.65625
+      },
+      {
+        "update": 379,
+        "ce": 0.50614994764328,
+        "accuracy": 0.875
+      },
+      {
+        "update": 505,
+        "ce": 0.6452010869979858,
+        "accuracy": 0.84375
+      },
+      {
+        "update": 631,
+        "ce": 0.5516736507415771,
+        "accuracy": 0.875
+      },
+      {
+        "update": 757,
+        "ce": 0.5924741625785828,
+        "accuracy": 0.78125
+      },
+      {
+        "update": 883,
+        "ce": 0.6649143099784851,
+        "accuracy": 0.78125
+      },
+      {
+        "update": 1009,
+        "ce": 0.4348999559879303,
+        "accuracy": 0.875
+      },
+      {
+        "update": 1135,
+        "ce": 0.5360494256019592,
+        "accuracy": 0.84375
+      },
+      {
+        "update": 1261,
+        "ce": 0.5198590159416199,
+        "accuracy": 0.84375
+      },
+      {
+        "update": 1387,
+        "ce": 0.45572587847709656,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 1513,
+        "ce": 0.5123225450515747,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 1639,
+        "ce": 0.30931174755096436,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 1765,
+        "ce": 0.25866472721099854,
+        "accuracy": 0.96875
+      },
+      {
+        "update": 1891,
+        "ce": 0.21645362675189972,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 2017,
+        "ce": 0.3769742250442505,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 2084,
+        "ce": 0.4400227963924408,
+        "accuracy": 0.90625
+      }
+    ],
+    "costs": {
+      "training_blocks": 66688,
+      "updates": 2084,
+      "forward_rf": 1067008,
+      "reverse_rf": 1067008,
+      "csi_pilot_rf": 0,
+      "statistical_pilot_pairs": 0,
+      "statistical_pilot_rf": 0,
+      "rf_total": 2134016,
+      "norm_bits": 17072128,
+      "digital_gradient_bits": 0,
+      "calibration_bits": 0,
+      "common_schedule_bits": 192,
+      "phase_code_bits_local": null,
+      "wait_lambda_per_block": 0.59,
+      "wait_seconds_3p5GHz_15mps": 0.0033690961946666667,
+      "privileged_exact_rho": true
+    },
+    "seconds": 2.111419916152954,
+    "checkpoint_dir": "checkpoints/A_confirm_lr0.1_s73171001_d0.5900_oracle_k64_v0.1"
+  },
+  "recheck": {
+    "tag": "A_extremum_recheck_s73171001_d0.5900_oracle_k64_v0.1",
+    "task": "A",
+    "seed": 73171001,
+    "displacement": 0.59,
+    "method": "oracle",
+    "pilot_pairs": 0,
+    "noise_variance": 0.1,
+    "service": {
+      "ce": 0.4371740221977234,
+      "accuracy": 0.88
+    },
+    "train_evaluation": {
+      "ce": 0.4024139642715454,
+      "accuracy": 0.8887939453125
+    },
+    "rho": -0.3996009470092562,
+    "calibration_alpha": {
+      "real": -0.3996009470092561,
+      "imag": 1.5612511283791264e-17
+    },
+    "post": {
+      "real": -1.0,
+      "imag": 0.0
+    },
+    "calibration": {
+      "oracle": true,
+      "calibration_not_used": true
+    },
+    "checks": {
+      "norm_clips": 15453,
+      "digital_clips": 0,
+      "max_forward_power": 1.0000005960464478,
+      "max_reverse_power": 1.0000004768371582
+    },
+    "trace": [
+      {
+        "update": 1,
+        "ce": 2.3025851249694824,
+        "accuracy": 0.25
+      },
+      {
+        "update": 127,
+        "ce": 1.3417775630950928,
+        "accuracy": 0.625
+      },
+      {
+        "update": 253,
+        "ce": 0.9315452575683594,
+        "accuracy": 0.65625
+      },
+      {
+        "update": 379,
+        "ce": 0.50614994764328,
+        "accuracy": 0.875
+      },
+      {
+        "update": 505,
+        "ce": 0.6452010869979858,
+        "accuracy": 0.84375
+      },
+      {
+        "update": 631,
+        "ce": 0.5516736507415771,
+        "accuracy": 0.875
+      },
+      {
+        "update": 757,
+        "ce": 0.5924741625785828,
+        "accuracy": 0.78125
+      },
+      {
+        "update": 883,
+        "ce": 0.6649143099784851,
+        "accuracy": 0.78125
+      },
+      {
+        "update": 1009,
+        "ce": 0.4348999559879303,
+        "accuracy": 0.875
+      },
+      {
+        "update": 1135,
+        "ce": 0.5360494256019592,
+        "accuracy": 0.84375
+      },
+      {
+        "update": 1261,
+        "ce": 0.5198590159416199,
+        "accuracy": 0.84375
+      },
+      {
+        "update": 1387,
+        "ce": 0.45572587847709656,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 1513,
+        "ce": 0.5123225450515747,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 1639,
+        "ce": 0.30931174755096436,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 1765,
+        "ce": 0.25866472721099854,
+        "accuracy": 0.96875
+      },
+      {
+        "update": 1891,
+        "ce": 0.21645362675189972,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 2017,
+        "ce": 0.3769742250442505,
+        "accuracy": 0.90625
+      },
+      {
+        "update": 2084,
+        "ce": 0.4400227963924408,
+        "accuracy": 0.90625
+      }
+    ],
+    "costs": {
+      "training_blocks": 66688,
+      "updates": 2084,
+      "forward_rf": 1067008,
+      "reverse_rf": 1067008,
+      "csi_pilot_rf": 0,
+      "statistical_pilot_pairs": 0,
+      "statistical_pilot_rf": 0,
+      "rf_total": 2134016,
+      "norm_bits": 17072128,
+      "digital_gradient_bits": 0,
+      "calibration_bits": 0,
+      "common_schedule_bits": 192,
+      "phase_code_bits_local": null,
+      "wait_lambda_per_block": 0.59,
+      "wait_seconds_3p5GHz_15mps": 0.0033690961946666667,
+      "privileged_exact_rho": true
+    },
+    "seconds": 2.5681049823760986,
+    "checkpoint_dir": "checkpoints/A_extremum_recheck_s73171001_d0.5900_oracle_k64_v0.1"
+  },
+  "match_recorded_precision": true,
+  "G": [
+    {
+      "tag": "A_extremum_G_s73171001_d0.6098_oracle_k64_v0.1",
+      "task": "A",
+      "seed": 73171001,
+      "displacement": 0.6098,
+      "method": "oracle",
+      "pilot_pairs": 0,
+      "noise_variance": 0.1,
+      "service": {
+        "ce": 0.46325430274009705,
+        "accuracy": 0.876
+      },
+      "train_evaluation": {
+        "ce": 0.4324071407318115,
+        "accuracy": 0.8839111328125
+      },
+      "rho": -0.40275938599366384,
+      "calibration_alpha": {
+        "real": -0.4027593859936635,
+        "imag": 3.8163916471489756e-17
+      },
+      "post": {
+        "real": -1.0,
+        "imag": 0.0
+      },
+      "calibration": {
+        "oracle": true,
+        "calibration_not_used": true
+      },
+      "checks": {
+        "norm_clips": 14035,
+        "digital_clips": 0,
+        "max_forward_power": 1.0000005960464478,
+        "max_reverse_power": 1.0000004768371582
+      },
+      "trace": [
+        {
+          "update": 1,
+          "ce": 2.3025851249694824,
+          "accuracy": 0.25
+        },
+        {
+          "update": 127,
+          "ce": 1.1989467144012451,
+          "accuracy": 0.65625
+        },
+        {
+          "update": 253,
+          "ce": 1.0376689434051514,
+          "accuracy": 0.65625
+        },
+        {
+          "update": 379,
+          "ce": 0.6700069904327393,
+          "accuracy": 0.75
+        },
+        {
+          "update": 505,
+          "ce": 0.6264181733131409,
+          "accuracy": 0.78125
+        },
+        {
+          "update": 631,
+          "ce": 0.7377520799636841,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 757,
+          "ce": 0.6676355004310608,
+          "accuracy": 0.78125
+        },
+        {
+          "update": 883,
+          "ce": 1.007154107093811,
+          "accuracy": 0.65625
+        },
+        {
+          "update": 1009,
+          "ce": 0.41522353887557983,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1135,
+          "ce": 0.7688144445419312,
+          "accuracy": 0.78125
+        },
+        {
+          "update": 1261,
+          "ce": 0.493976354598999,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1387,
+          "ce": 0.35764655470848083,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1513,
+          "ce": 0.45448917150497437,
+          "accuracy": 0.875
+        },
+        {
+          "update": 1639,
+          "ce": 0.34853941202163696,
+          "accuracy": 0.9375
+        },
+        {
+          "update": 1765,
+          "ce": 0.5960618853569031,
+          "accuracy": 0.875
+        },
+        {
+          "update": 1891,
+          "ce": 0.3239990174770355,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 2016,
+          "ce": 0.9313217401504517,
+          "accuracy": 0.75
+        }
+      ],
+      "costs": {
+        "training_blocks": 64512,
+        "updates": 2016,
+        "forward_rf": 1032192,
+        "reverse_rf": 1032192,
+        "csi_pilot_rf": 0,
+        "statistical_pilot_pairs": 0,
+        "statistical_pilot_rf": 0,
+        "rf_total": 2064384,
+        "norm_bits": 16515072,
+        "digital_gradient_bits": 0,
+        "calibration_bits": 0,
+        "common_schedule_bits": 192,
+        "phase_code_bits_local": null,
+        "wait_lambda_per_block": 0.6098,
+        "wait_seconds_3p5GHz_15mps": 0.003482160778826667,
+        "privileged_exact_rho": true
+      },
+      "seconds": 2.0598740577697754,
+      "checkpoint_dir": "checkpoints/A_extremum_G_s73171001_d0.6098_oracle_k64_v0.1"
+    },
+    {
+      "tag": "A_extremum_G_s73171002_d0.6098_oracle_k64_v0.1",
+      "task": "A",
+      "seed": 73171002,
+      "displacement": 0.6098,
+      "method": "oracle",
+      "pilot_pairs": 0,
+      "noise_variance": 0.1,
+      "service": {
+        "ce": 0.5610758662223816,
+        "accuracy": 0.8426
+      },
+      "train_evaluation": {
+        "ce": 0.5516959428787231,
+        "accuracy": 0.8463134765625
+      },
+      "rho": -0.40275938599366384,
+      "calibration_alpha": {
+        "real": -0.4027593859936635,
+        "imag": 3.8163916471489756e-17
+      },
+      "post": {
+        "real": -1.0,
+        "imag": 0.0
+      },
+      "calibration": {
+        "oracle": true,
+        "calibration_not_used": true
+      },
+      "checks": {
+        "norm_clips": 14185,
+        "digital_clips": 0,
+        "max_forward_power": 1.0000005960464478,
+        "max_reverse_power": 1.0000004768371582
+      },
+      "trace": [
+        {
+          "update": 1,
+          "ce": 2.3025851249694824,
+          "accuracy": 0.09375
+        },
+        {
+          "update": 127,
+          "ce": 1.3499186038970947,
+          "accuracy": 0.5625
+        },
+        {
+          "update": 253,
+          "ce": 0.8987618088722229,
+          "accuracy": 0.6875
+        },
+        {
+          "update": 379,
+          "ce": 1.103522539138794,
+          "accuracy": 0.6875
+        },
+        {
+          "update": 505,
+          "ce": 0.5882575511932373,
+          "accuracy": 0.8125
+        },
+        {
+          "update": 631,
+          "ce": 0.7340736985206604,
+          "accuracy": 0.875
+        },
+        {
+          "update": 757,
+          "ce": 1.1105873584747314,
+          "accuracy": 0.71875
+        },
+        {
+          "update": 883,
+          "ce": 0.9509655237197876,
+          "accuracy": 0.75
+        },
+        {
+          "update": 1009,
+          "ce": 0.8636707067489624,
+          "accuracy": 0.78125
+        },
+        {
+          "update": 1135,
+          "ce": 0.4390248954296112,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 1261,
+          "ce": 0.4525449275970459,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 1387,
+          "ce": 0.28848931193351746,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1513,
+          "ce": 0.2399953305721283,
+          "accuracy": 0.96875
+        },
+        {
+          "update": 1639,
+          "ce": 0.6331645250320435,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 1765,
+          "ce": 0.18057970702648163,
+          "accuracy": 0.9375
+        },
+        {
+          "update": 1891,
+          "ce": 0.5965931415557861,
+          "accuracy": 0.875
+        },
+        {
+          "update": 2016,
+          "ce": 0.42421090602874756,
+          "accuracy": 0.84375
+        }
+      ],
+      "costs": {
+        "training_blocks": 64512,
+        "updates": 2016,
+        "forward_rf": 1032192,
+        "reverse_rf": 1032192,
+        "csi_pilot_rf": 0,
+        "statistical_pilot_pairs": 0,
+        "statistical_pilot_rf": 0,
+        "rf_total": 2064384,
+        "norm_bits": 16515072,
+        "digital_gradient_bits": 0,
+        "calibration_bits": 0,
+        "common_schedule_bits": 192,
+        "phase_code_bits_local": null,
+        "wait_lambda_per_block": 0.6098,
+        "wait_seconds_3p5GHz_15mps": 0.003482160778826667,
+        "privileged_exact_rho": true
+      },
+      "seconds": 1.9320094585418701,
+      "checkpoint_dir": "checkpoints/A_extremum_G_s73171002_d0.6098_oracle_k64_v0.1"
+    },
+    {
+      "tag": "A_extremum_G_s73171003_d0.6098_oracle_k64_v0.1",
+      "task": "A",
+      "seed": 73171003,
+      "displacement": 0.6098,
+      "method": "oracle",
+      "pilot_pairs": 0,
+      "noise_variance": 0.1,
+      "service": {
+        "ce": 0.4732658267021179,
+        "accuracy": 0.8757
+      },
+      "train_evaluation": {
+        "ce": 0.4683324992656708,
+        "accuracy": 0.883056640625
+      },
+      "rho": -0.40275938599366384,
+      "calibration_alpha": {
+        "real": -0.4027593859936635,
+        "imag": 3.8163916471489756e-17
+      },
+      "post": {
+        "real": -1.0,
+        "imag": 0.0
+      },
+      "calibration": {
+        "oracle": true,
+        "calibration_not_used": true
+      },
+      "checks": {
+        "norm_clips": 16323,
+        "digital_clips": 0,
+        "max_forward_power": 1.0000005960464478,
+        "max_reverse_power": 1.0000004768371582
+      },
+      "trace": [
+        {
+          "update": 1,
+          "ce": 2.3025851249694824,
+          "accuracy": 0.0
+        },
+        {
+          "update": 127,
+          "ce": 1.4271702766418457,
+          "accuracy": 0.5
+        },
+        {
+          "update": 253,
+          "ce": 1.036605715751648,
+          "accuracy": 0.59375
+        },
+        {
+          "update": 379,
+          "ce": 1.1248528957366943,
+          "accuracy": 0.625
+        },
+        {
+          "update": 505,
+          "ce": 0.7674210667610168,
+          "accuracy": 0.8125
+        },
+        {
+          "update": 631,
+          "ce": 0.6213316321372986,
+          "accuracy": 0.8125
+        },
+        {
+          "update": 757,
+          "ce": 0.7391915321350098,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 883,
+          "ce": 0.3588672876358032,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1009,
+          "ce": 0.5944811701774597,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 1135,
+          "ce": 0.5739431977272034,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 1261,
+          "ce": 0.32529324293136597,
+          "accuracy": 0.875
+        },
+        {
+          "update": 1387,
+          "ce": 0.33452078700065613,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1513,
+          "ce": 0.3808077871799469,
+          "accuracy": 0.9375
+        },
+        {
+          "update": 1639,
+          "ce": 0.3920428156852722,
+          "accuracy": 0.875
+        },
+        {
+          "update": 1765,
+          "ce": 0.4588525891304016,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1891,
+          "ce": 0.5585450530052185,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 2016,
+          "ce": 0.6399961709976196,
+          "accuracy": 0.875
+        }
+      ],
+      "costs": {
+        "training_blocks": 64512,
+        "updates": 2016,
+        "forward_rf": 1032192,
+        "reverse_rf": 1032192,
+        "csi_pilot_rf": 0,
+        "statistical_pilot_pairs": 0,
+        "statistical_pilot_rf": 0,
+        "rf_total": 2064384,
+        "norm_bits": 16515072,
+        "digital_gradient_bits": 0,
+        "calibration_bits": 0,
+        "common_schedule_bits": 192,
+        "phase_code_bits_local": null,
+        "wait_lambda_per_block": 0.6098,
+        "wait_seconds_3p5GHz_15mps": 0.003482160778826667,
+        "privileged_exact_rho": true
+      },
+      "seconds": 1.8952231407165527,
+      "checkpoint_dir": "checkpoints/A_extremum_G_s73171003_d0.6098_oracle_k64_v0.1"
+    },
+    {
+      "tag": "A_extremum_G_s73171004_d0.6098_oracle_k64_v0.1",
+      "task": "A",
+      "seed": 73171004,
+      "displacement": 0.6098,
+      "method": "oracle",
+      "pilot_pairs": 0,
+      "noise_variance": 0.1,
+      "service": {
+        "ce": 0.45889022946357727,
+        "accuracy": 0.8767
+      },
+      "train_evaluation": {
+        "ce": 0.43596184253692627,
+        "accuracy": 0.88525390625
+      },
+      "rho": -0.40275938599366384,
+      "calibration_alpha": {
+        "real": -0.4027593859936635,
+        "imag": 3.8163916471489756e-17
+      },
+      "post": {
+        "real": -1.0,
+        "imag": 0.0
+      },
+      "calibration": {
+        "oracle": true,
+        "calibration_not_used": true
+      },
+      "checks": {
+        "norm_clips": 19902,
+        "digital_clips": 0,
+        "max_forward_power": 1.0000005960464478,
+        "max_reverse_power": 1.0000004768371582
+      },
+      "trace": [
+        {
+          "update": 1,
+          "ce": 2.3025851249694824,
+          "accuracy": 0.0625
+        },
+        {
+          "update": 127,
+          "ce": 1.32891845703125,
+          "accuracy": 0.5
+        },
+        {
+          "update": 253,
+          "ce": 0.9238579273223877,
+          "accuracy": 0.78125
+        },
+        {
+          "update": 379,
+          "ce": 0.8428828716278076,
+          "accuracy": 0.875
+        },
+        {
+          "update": 505,
+          "ce": 0.6531364321708679,
+          "accuracy": 0.71875
+        },
+        {
+          "update": 631,
+          "ce": 0.9272660613059998,
+          "accuracy": 0.8125
+        },
+        {
+          "update": 757,
+          "ce": 0.9365576505661011,
+          "accuracy": 0.78125
+        },
+        {
+          "update": 883,
+          "ce": 0.42739635705947876,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1009,
+          "ce": 0.3681805729866028,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1135,
+          "ce": 0.2630067467689514,
+          "accuracy": 0.96875
+        },
+        {
+          "update": 1261,
+          "ce": 0.41821789741516113,
+          "accuracy": 0.875
+        },
+        {
+          "update": 1387,
+          "ce": 0.7106330394744873,
+          "accuracy": 0.78125
+        },
+        {
+          "update": 1513,
+          "ce": 0.42153531312942505,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 1639,
+          "ce": 0.4397234320640564,
+          "accuracy": 0.90625
+        },
+        {
+          "update": 1765,
+          "ce": 0.6449095606803894,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 1891,
+          "ce": 0.592665433883667,
+          "accuracy": 0.84375
+        },
+        {
+          "update": 2016,
+          "ce": 0.3599869906902313,
+          "accuracy": 0.8125
+        }
+      ],
+      "costs": {
+        "training_blocks": 64512,
+        "updates": 2016,
+        "forward_rf": 1032192,
+        "reverse_rf": 1032192,
+        "csi_pilot_rf": 0,
+        "statistical_pilot_pairs": 0,
+        "statistical_pilot_rf": 0,
+        "rf_total": 2064384,
+        "norm_bits": 16515072,
+        "digital_gradient_bits": 0,
+        "calibration_bits": 0,
+        "common_schedule_bits": 192,
+        "phase_code_bits_local": null,
+        "wait_lambda_per_block": 0.6098,
+        "wait_seconds_3p5GHz_15mps": 0.003482160778826667,
+        "privileged_exact_rho": true
+      },
+      "seconds": 1.9012494087219238,
+      "checkpoint_dir": "checkpoints/A_extremum_G_s73171004_d0.6098_oracle_k64_v0.1"
+    }
+  ]
+}

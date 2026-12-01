@@ -1,0 +1,60 @@
+{"unix": 1794927474.830282, "event": "download_start", "url": "https://ossci-datasets.s3.amazonaws.com/mnist/train-images-idx3-ubyte.gz"}
+{"unix": 1794928314.71521, "event": "download_done", "file": "train-images-idx3-ubyte.gz"}
+{"unix": 1794928314.855596, "event": "download_start", "url": "https://ossci-datasets.s3.amazonaws.com/mnist/train-labels-idx1-ubyte.gz"}
+{"unix": 1794928320.6122606, "event": "download_done", "file": "train-labels-idx1-ubyte.gz"}
+{"unix": 1794928320.626167, "event": "download_start", "url": "https://ossci-datasets.s3.amazonaws.com/mnist/t10k-images-idx3-ubyte.gz"}
+{"unix": 1794928422.311504, "event": "download_done", "file": "t10k-images-idx3-ubyte.gz"}
+{"unix": 1794928422.3535242, "event": "download_start", "url": "https://ossci-datasets.s3.amazonaws.com/mnist/t10k-labels-idx1-ubyte.gz"}
+{"unix": 1794928423.1959732, "event": "download_done", "file": "t10k-labels-idx1-ubyte.gz"}
+{"unix": 1794928423.2569902, "event": "task_start", "tag": "A_gate_s73170001_d0.0000_csi_k64_v0.1"}
+{"unix": 1794928428.5958529, "event": "task_done", "tag": "A_gate_s73170001_d0.0000_csi_k64_v0.1", "service": {"ce": 0.2355623096227646, "accuracy": 0.9391}, "seconds": 5.3268883228302}
+{"unix": 1794928428.5989735, "event": "task_start", "tag": "A_gate_s73170002_d0.0000_csi_k64_v0.1"}
+{"unix": 1794928433.085564, "event": "task_done", "tag": "A_gate_s73170002_d0.0000_csi_k64_v0.1", "service": {"ce": 0.2509686052799225, "accuracy": 0.9348}, "seconds": 4.475554466247559}
+{"unix": 1794928624.524472, "event": "task_start", "tag": "A_tune_lr0.003_s73170001_d0.6098_oracle_k64_v0.1"}
+{"unix": 1794928627.065897, "event": "task_done", "tag": "A_tune_lr0.003_s73170001_d0.6098_oracle_k64_v0.1", "service": {"ce": 0.515640139579773, "accuracy": 0.8625}, "seconds": 2.534620523452759}
+{"unix": 1794928627.0689065, "event": "task_start", "tag": "A_tune_lr0.003_s73170002_d0.6098_oracle_k64_v0.1"}
+{"unix": 1794928629.3176444, "event": "task_done", "tag": "A_tune_lr0.003_s73170002_d0.6098_oracle_k64_v0.1", "service": {"ce": 0.4749995470046997, "accuracy": 0.8694}, "seconds": 2.2379136085510254}
+{"unix": 1794928629.3206449, "event": "task_start", "tag": "A_tune_lr0.01_s73170001_d0.6098_oracle_k64_v0.1"}
+{"unix": 1794928631.3097425, "event": "task_done", "tag": "A_tune_lr0.01_s73170001_d0.6098_oracle_k64_v0.1", "service": {"ce": 0.4849381744861603, "accuracy": 0.8732}, "seconds": 1.9781334400177002}
+{"unix": 1794928631.3126903, "event": "task_start", "tag": "A_tune_lr0.01_s73170002_d0.6098_oracle_k64_v0.1"}
+{"unix": 1794928633.694474, "event": "task_done", "tag": "A_tune_lr0.01_s73170002_d0.6098_oracle_k64_v0.1", "service": {"ce": 0.4637710452079773, "accuracy": 0.8765}, "seconds": 2.3707876205444336}
+{"unix": 1794928633.6977692, "event": "task_start", "tag": "A_tune_lr0.03_s73170001_d0.6098_oracle_k64_v0.1"}
+{"unix": 1794928635.7136223, "event": "task_done", "tag": "A_tune_lr0.03_s73170001_d0.6098_oracle_k64_v0.1", "service": {"ce": 0.464688777923584, "accuracy": 0.8711}, "seconds": 2.010413885116577}
+{"unix": 1794928635.7164025, "event": "task_start", "tag": "A_tune_lr0.03_s73170002_d0.6098_oracle_k64_v0.1"}
+{"unix": 1794928637.9694664, "event": "task_done", "tag": "A_tune_lr0.03_s73170002_d0.6098_oracle_k64_v0.1", "service": {"ce": 0.4736296832561493, "accuracy": 0.8769}, "seconds": 2.2458608150482178}
+{"unix": 1794928637.9724882, "event": "task_start", "tag": "A_tune_lr0.1_s73170001_d0.6098_oracle_k64_v0.1"}
+{"unix": 1794928640.0325708, "event": "task_done", "tag": "A_tune_lr0.1_s73170001_d0.6098_oracle_k64_v0.1", "service": {"ce": 0.4183349609375, "accuracy": 0.8949}, "seconds": 2.0488502979278564}
+{"unix": 1794928640.0355568, "event": "task_start", "tag": "A_tune_lr0.1_s73170002_d0.6098_oracle_k64_v0.1"}
+{"unix": 1794928642.139091, "event": "task_done", "tag": "A_tune_lr0.1_s73170002_d0.6098_oracle_k64_v0.1", "service": {"ce": 0.4521176815032959, "accuracy": 0.874}, "seconds": 2.0920214653015137}
+{"unix": 1794928642.14282, "event": "task_start", "tag": "A_confirm_lr0.1_s73171001_d0.4000_oracle_k64_v0.1"}
+{"unix": 1794928645.5807865, "event": "task_done", "tag": "A_confirm_lr0.1_s73171001_d0.4000_oracle_k64_v0.1", "service": {"ce": 1.167678713798523, "accuracy": 0.5865}, "seconds": 3.426607370376587}
+{"unix": 1794928645.5837476, "event": "task_start", "tag": "A_confirm_lr0.1_s73171002_d0.4000_oracle_k64_v0.1"}
+{"unix": 1794928648.5092125, "event": "task_done", "tag": "A_confirm_lr0.1_s73171002_d0.4000_oracle_k64_v0.1", "service": {"ce": 1.0054974555969238, "accuracy": 0.6605}, "seconds": 2.9141688346862793}
+{"unix": 1794928648.512104, "event": "task_start", "tag": "A_confirm_lr0.1_s73171003_d0.4000_oracle_k64_v0.1"}
+{"unix": 1794928651.546306, "event": "task_done", "tag": "A_confirm_lr0.1_s73171003_d0.4000_oracle_k64_v0.1", "service": {"ce": 1.1482620239257812, "accuracy": 0.6283}, "seconds": 3.023380994796753}
+{"unix": 1794928651.5491128, "event": "task_start", "tag": "A_confirm_lr0.1_s73171004_d0.4000_oracle_k64_v0.1"}
+{"unix": 1794928654.4806435, "event": "task_done", "tag": "A_confirm_lr0.1_s73171004_d0.4000_oracle_k64_v0.1", "service": {"ce": 1.1403093338012695, "accuracy": 0.6113}, "seconds": 2.9200775623321533}
+{"unix": 1794928654.4836047, "event": "task_start", "tag": "A_confirm_lr0.1_s73171001_d0.5900_oracle_k64_v0.1"}
+{"unix": 1794928656.6061785, "event": "task_done", "tag": "A_confirm_lr0.1_s73171001_d0.5900_oracle_k64_v0.1", "service": {"ce": 0.4371740221977234, "accuracy": 0.88}, "seconds": 2.111419916152954}
+{"unix": 1794928656.6090977, "event": "task_start", "tag": "A_confirm_lr0.1_s73171002_d0.5900_oracle_k64_v0.1"}
+{"unix": 1794928658.597877, "event": "task_done", "tag": "A_confirm_lr0.1_s73171002_d0.5900_oracle_k64_v0.1", "service": {"ce": 0.4317673444747925, "accuracy": 0.8804}, "seconds": 1.9775428771972656}
+{"unix": 1794928658.6007314, "event": "task_start", "tag": "A_confirm_lr0.1_s73171003_d0.5900_oracle_k64_v0.1"}
+{"unix": 1794928660.6166651, "event": "task_done", "tag": "A_confirm_lr0.1_s73171003_d0.5900_oracle_k64_v0.1", "service": {"ce": 0.427043080329895, "accuracy": 0.889}, "seconds": 2.0047314167022705}
+{"unix": 1794928660.6197066, "event": "task_start", "tag": "A_confirm_lr0.1_s73171004_d0.5900_oracle_k64_v0.1"}
+{"unix": 1794928662.614695, "event": "task_done", "tag": "A_confirm_lr0.1_s73171004_d0.5900_oracle_k64_v0.1", "service": {"ce": 0.46473339200019836, "accuracy": 0.877}, "seconds": 1.984100341796875}
+{"unix": 1794928662.6177323, "event": "task_start", "tag": "A_confirm_lr0.1_s73171001_d1.1100_oracle_k64_v0.1"}
+{"unix": 1794928663.7126174, "event": "task_done", "tag": "A_confirm_lr0.1_s73171001_d1.1100_oracle_k64_v0.1", "service": {"ce": 0.7556214332580566, "accuracy": 0.7944}, "seconds": 1.083890676498413}
+{"unix": 1794928663.7155921, "event": "task_start", "tag": "A_confirm_lr0.1_s73171002_d1.1100_oracle_k64_v0.1"}
+{"unix": 1794928664.794959, "event": "task_done", "tag": "A_confirm_lr0.1_s73171002_d1.1100_oracle_k64_v0.1", "service": {"ce": 0.6804525852203369, "accuracy": 0.8061}, "seconds": 1.0683503150939941}
+{"unix": 1794928664.7980266, "event": "task_start", "tag": "A_confirm_lr0.1_s73171003_d1.1100_oracle_k64_v0.1"}
+{"unix": 1794928665.8890493, "event": "task_done", "tag": "A_confirm_lr0.1_s73171003_d1.1100_oracle_k64_v0.1", "service": {"ce": 0.7141449451446533, "accuracy": 0.7999}, "seconds": 1.0799975395202637}
+{"unix": 1794928665.8922596, "event": "task_start", "tag": "A_confirm_lr0.1_s73171004_d1.1100_oracle_k64_v0.1"}
+{"unix": 1794928666.9896953, "event": "task_done", "tag": "A_confirm_lr0.1_s73171004_d1.1100_oracle_k64_v0.1", "service": {"ce": 0.6688488125801086, "accuracy": 0.8217}, "seconds": 1.086491346359253}
+{"unix": 1794928666.992645, "event": "task_start", "tag": "A_confirm_lr0.1_s73171001_d0.5900_raw_k64_v0.1"}
+{"unix": 1794928669.2873347, "event": "task_done", "tag": "A_confirm_lr0.1_s73171001_d0.5900_raw_k64_v0.1", "service": {"ce": 2.3016488552093506, "accuracy": 0.103}, "seconds": 2.2833683490753174}
+{"unix": 1794928669.2902734, "event": "task_start", "tag": "A_confirm_lr0.1_s73171002_d0.5900_raw_k64_v0.1"}
+{"unix": 1794928671.4127262, "event": "task_done", "tag": "A_confirm_lr0.1_s73171002_d0.5900_raw_k64_v0.1", "service": {"ce": 2.3013954162597656, "accuracy": 0.1146}, "seconds": 2.1111767292022705}
+{"unix": 1794928671.415733, "event": "task_start", "tag": "A_confirm_lr0.1_s73171003_d0.5900_raw_k64_v0.1"}
+{"unix": 1794928673.413628, "event": "task_done", "tag": "A_confirm_lr0.1_s73171003_d0.5900_raw_k64_v0.1", "service": {"ce": 2.3014285564422607, "accuracy": 0.1135}, "seconds": 1.9870045185089111}
+{"unix": 1794928673.416571, "event": "task_start", "tag": "A_confirm_lr0.1_s73171004_d0.5900_raw_k64_v0.1"}
+{"unix": 1794928675.5694776, "event": "task_done", "tag": "A_confirm_lr0.1_s73171004_d0.5900_raw_k64_v0.1", "service": {"ce": 2.3020381927490234, "accuracy": 0.1135}, "seconds": 2.141313076019287}
